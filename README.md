@@ -1,0 +1,1 @@
+# Perspectiv Merchant Logo CDN
